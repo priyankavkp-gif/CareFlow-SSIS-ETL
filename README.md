@@ -35,7 +35,7 @@ CSV files ──► Staging (stg.*) ──► Dimensions (dw.Dim*) ──► Fac
 
 ## Star schema
 ```mermaid
-ERDiagram
+erDiagram
     FactEncounter }o--|| DimPatient  : PatientKey
     FactEncounter }o--|| DimProvider : ProviderKey
     FactEncounter }o--|| DimFacility : FacilityKey
